@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e2b6b6;
+    color: #704242;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+header {
+    background-color: #691053;
+    color: #dd8add;
+    padding: 2px;
+    border-radius: 100px;
+}
+.tarjeta {
+    background-color: #f09999;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+}
